@@ -1,6 +1,6 @@
 # StreamMind — Streaming Agent #6: Win-Back Campaign Builder
 
-**Part of the [StreamMind](https://github.com/shreya-patel-PM) AI Product Builder portfolio — 27 agents across streaming, PM automation, and pharma.**
+**Part of the [StreamMind](https://github.com/shreya-patel-PM) AI Product Builder portfolio — 21 agents across streaming, PM automation, and pharma.**
 
 ## What it does
 
